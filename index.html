@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pertemuan 8 | Kawasan Konservasi dan Perlindungan Flora-Fauna Indonesia</title>
+<style>
+:root {
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ink:#172536;
+  --muted:#637486;
+  --primary:#394f9b;
+  --primary-dark:#202f64;
+  --soft:#e7ebff;
+  --soft-2:#f4f6ff;
+  --accent:#f09b57;
+  --accent-soft:#fff0e4;
+  --green:#2f8f83;
+  --red:#c84a4a;
+  --line:#dfe4f1;
+  --shadow:0 22px 58px rgba(32,47,100,.14);
+  --shadow-soft:0 12px 34px rgba(32,47,100,.10);
+  --radius:28px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  line-height:1.68;
+  background:
+    radial-gradient(circle at 3% 0%,rgba(240,155,87,.16),transparent 35%),
+    radial-gradient(circle at 96% 5%,rgba(57,79,155,.16),transparent 32%),
+    linear-gradient(180deg,#fbfcff,var(--bg));
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.progress{position:fixed;top:0;left:0;width:0;height:5px;z-index:999;background:linear-gradient(90deg,var(--primary),var(--accent));transition:.12s}
+header{position:sticky;top:0;z-index:80;background:rgba(246,248,252,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(32,47,100,.10)}
+nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:950;color:var(--primary-dark);white-space:nowrap;letter-spacing:-.02em}
+.brand-mark{width:40px;height:40px;border-radius:16px;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;display:grid;place-items:center;font-weight:950;box-shadow:var(--shadow-soft)}
+.nav-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.nav-links a,.btn{
+  border:0;border-radius:999px;padding:9px 14px;background:rgba(255,255,255,.86);
+  color:var(--primary-dark);font-weight:850;box-shadow:inset 0 0 0 1px rgba(32,47,100,.12);
+  cursor:pointer;transition:.2s
+}
+.nav-links a:hover,.btn:hover{transform:translateY(-2px);background:var(--soft)}
+.btn.primary{background:var(--primary);color:#fff;box-shadow:0 16px 32px rgba(57,79,155,.22)}
+.btn.accent{background:var(--accent-soft);color:#744014}
+.container{max-width:1180px;margin:auto;padding:30px 22px 80px}
+section{margin-top:50px;scroll-margin-top:92px}
+.hero{min-height:82vh;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:30px;padding:36px 0 30px}
+.eyebrow{display:inline-flex;padding:8px 14px;margin-bottom:18px;border-radius:999px;background:var(--soft);color:var(--primary-dark);font-size:.92rem;font-weight:900}
+h1{font-size:clamp(2.58rem,5.8vw,5.55rem);line-height:.95;letter-spacing:-.075em;margin-bottom:22px;color:#102334}
+h2{font-size:clamp(1.85rem,3.4vw,3.15rem);line-height:1;letter-spacing:-.055em;color:#102334}
+h3{line-height:1.22;color:#102334}
+.lead{max-width:760px;color:var(--muted);font-size:clamp(1.06rem,1.85vw,1.24rem)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-panel{min-height:520px;padding:18px;border-radius:38px;background:radial-gradient(circle at 86% 8%,rgba(240,155,87,.22),transparent 32%),linear-gradient(145deg,#fff,var(--soft));box-shadow:var(--shadow);border:1px solid rgba(32,47,100,.10);display:grid;gap:16px;overflow:hidden}
+.hero-photo{position:relative;min-height:350px;border-radius:30px;overflow:hidden;background:#dce2f6}
+.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,35,52,.02),rgba(16,35,52,.68))}
+.hero-photo-label{position:absolute;left:18px;right:18px;bottom:18px;color:#fff;z-index:2;font-size:clamp(1.35rem,2vw,2rem);font-weight:950;line-height:1.05;letter-spacing:-.04em}
+.question-box{border-radius:24px;background:rgba(255,255,255,.80);border:1px solid rgba(32,47,100,.12);padding:18px;color:var(--primary-dark)}
+.question-box strong{display:block;margin-bottom:6px;font-size:1.05rem}
+.section-title{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;margin-bottom:20px}
+.section-title p{max-width:700px;color:var(--muted)}
+.grid{display:grid;gap:18px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid rgba(32,47,100,.09);border-radius:var(--radius);box-shadow:var(--shadow-soft);overflow:hidden}
+.card-pad{padding:22px}
+.card p,.card li{color:var(--muted)}
+.visual-card figure{height:235px;background:#dce2f6;overflow:hidden}
+.visual-card figure img{width:100%;height:100%;object-fit:cover}
+.visual-card .body{padding:20px 22px 22px}
+.tag{display:inline-flex;margin-bottom:10px;border-radius:999px;background:var(--soft);color:var(--primary-dark);font-weight:850;font-size:.88rem;padding:6px 10px}
+.term-card{padding:22px;background:#fff;border-radius:24px;box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.09)}
+.term-card h3{margin-bottom:8px;font-size:1.14rem}
+.term-card p{color:var(--muted)}
+.story-panel{border-radius:34px;padding:28px;background:linear-gradient(135deg,rgba(57,79,155,.96),rgba(32,47,100,.95)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Rinca_Island.jpg?width=1920") center/cover no-repeat;color:#fff;box-shadow:var(--shadow);overflow:hidden}
+.story-panel h2,.story-panel h3{color:#fff}
+.story-panel p{color:rgba(255,255,255,.88)}
+.story-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.story-item{border-radius:22px;padding:18px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22)}
+.story-item p{font-size:.95rem;color:rgba(255,255,255,.88)}
+.type-card{display:grid;grid-template-rows:auto 1fr;background:#fff;border-radius:30px;box-shadow:var(--shadow-soft);overflow:hidden;border:1px solid rgba(32,47,100,.09)}
+.type-card figure{height:240px;background:#dce2f6}
+.type-card figure img{width:100%;height:100%;object-fit:cover}
+.type-body{padding:22px}
+.type-body h3{font-size:1.35rem;margin-bottom:8px}
+.type-body p{color:var(--muted);margin-bottom:12px}
+.type-body ul{padding-left:18px;color:var(--muted)}
+.explain-box{border-radius:28px;padding:22px;background:linear-gradient(135deg,#fff,var(--soft));box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.09)}
+.explain-box h3{margin-bottom:8px}
+.explain-box p{color:var(--muted)}
+.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.check-card{background:#fff;border-radius:24px;padding:20px;box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.09)}
+.check-card h3{margin-bottom:8px}
+.check-card p{color:var(--muted)}
+.case-list{display:grid;gap:18px}
+.case-card{display:grid;grid-template-columns:360px 1fr;gap:0;background:#fff;border-radius:30px;overflow:hidden;box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.09)}
+.case-card figure{min-height:300px;background:#dce2f6}
+.case-card figure img{width:100%;height:100%;object-fit:cover}
+.case-body{padding:24px}
+.case-body h3{font-size:1.45rem;margin-bottom:8px}
+.case-body p{color:var(--muted);margin-bottom:12px}
+.case-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.case-points div{background:#f8f9ff;border:1px solid rgba(32,47,100,.08);border-radius:18px;padding:13px}
+.case-points strong{display:block;color:var(--primary-dark);margin-bottom:4px}
+.table-wrap{overflow-x:auto;border-radius:22px;box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.10);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:920px;background:#fff}
+th,td{padding:16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--primary);color:#fff;font-size:.92rem}
+td{color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.practice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.practice-card{background:#fff;border-radius:26px;padding:20px;box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.09)}
+.practice-card h3{margin-bottom:8px}
+.practice-card p{color:var(--muted)}
+.answer-pattern{border-left:6px solid var(--accent);background:var(--accent-soft);border-radius:18px;padding:16px;margin-top:16px;color:#744014;font-weight:780}
+.activity{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}
+.activity-display{min-height:390px;border-radius:34px;padding:24px;background:radial-gradient(circle at 80% 12%,rgba(240,155,87,.22),transparent 35%),linear-gradient(145deg,#fff,var(--soft));display:grid;align-content:center;justify-items:center;text-align:center;box-shadow:var(--shadow-soft)}
+.activity-photo{width:min(100%,350px);aspect-ratio:16/10;border-radius:26px;overflow:hidden;background:white;margin-bottom:18px;box-shadow:0 16px 32px rgba(32,47,100,.16);border:8px solid rgba(255,255,255,.72)}
+.activity-photo img{width:100%;height:100%;object-fit:cover}
+.pill{display:inline-flex;align-items:center;border-radius:999px;padding:7px 12px;background:var(--soft);color:var(--primary-dark);font-size:.9rem;font-weight:850}
+.option{display:block;width:100%;text-align:left;border:0;border-radius:18px;padding:13px 15px;margin-top:10px;background:#f4f6ff;color:var(--ink);font-weight:800;cursor:pointer;transition:.16s}
+.option:hover{transform:translateX(4px);background:var(--soft)}
+.option.correct{background:#dcf5ef;color:#125344;box-shadow:inset 0 0 0 2px var(--green)}
+.option.wrong{background:#ffe4e4;color:#7a1f1f;box-shadow:inset 0 0 0 2px var(--red)}
+.option:disabled{cursor:default}
+.feedback-box{margin-top:12px;padding:14px;border-radius:18px;background:var(--accent-soft);color:#744014;font-weight:800;display:none}
+.feedback-box.show{display:block}
+.quiz-card{margin-bottom:16px}
+.quiz-card h3{margin-bottom:13px}
+.score-board{position:sticky;top:84px;border-radius:28px;padding:22px;background:linear-gradient(135deg,#fff,var(--soft));box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.10)}
+.score-number{font-size:4rem;font-weight:950;letter-spacing:-.08em;line-height:1;color:var(--primary-dark)}
+.reflection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.reflection-card{background:#fff;border-radius:24px;padding:18px;box-shadow:var(--shadow-soft);border:1px solid rgba(32,47,100,.09)}
+.reflection-card h3{margin-bottom:8px}
+.reflection-card p{color:var(--muted)}
+.final-summary{border-radius:34px;padding:30px;background:linear-gradient(135deg,var(--primary-dark),#102334);color:#fff;box-shadow:var(--shadow)}
+.final-summary h2,.final-summary h3,.final-summary p{color:#fff}
+footer{margin-top:50px;padding-top:22px;text-align:center;color:var(--muted);font-size:.92rem}
+.image-error{background:linear-gradient(135deg,var(--soft),#fff);display:grid;place-items:center;min-height:220px}
+.image-error:after{content:"Gambar tidak terbaca";color:var(--primary-dark);font-weight:900}
+
+.quiz-explain{display:none;margin-top:14px;padding:14px 16px;border-radius:18px;background:var(--accent-soft);color:#744014;font-weight:760}
+.quiz-explain.show{display:block}
+.quiz-explain strong{color:#5a2f0d}
+.quiz-card{margin-bottom:16px}
+
+@media(max-width:980px){
+  .hero,.grid-2,.grid-3,.grid-4,.story-grid,.activity,.reflection-grid,.practice-grid,.check-grid{grid-template-columns:1fr}
+  .section-title{align-items:flex-start;flex-direction:column}
+  nav{align-items:flex-start;flex-direction:column}
+  .nav-links{justify-content:flex-start}
+  .case-card{grid-template-columns:1fr}
+  .case-card figure{height:280px}
+  .case-points{grid-template-columns:1fr}
+  .score-board{position:static}
+}
+@media(max-width:640px){
+  .container{padding-left:16px;padding-right:16px}
+  .hero-panel{min-height:440px}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header>
+  <nav>
+    <div class="brand"><div class="brand-mark">GEO</div>Geografi XI/F</div>
+    <div class="nav-links">
+      <a href="#awal">Awal</a>
+      <a href="#masalah">Masalah</a>
+      <a href="#pengertian">Pengertian</a>
+      <a href="#jenis">Jenis Kawasan</a>
+      <a href="#ancaman">Ancaman</a>
+      <a href="#kasus">Kasus</a>
+      <a href="#kuis">Kuis</a>
+      <a href="#refleksi">Refleksi</a>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+<section class="hero" id="awal">
+  <div>
+    <div class="eyebrow">Bahan Ajar Interaktif • Pertemuan 8 • 3 JP</div>
+    <h1>Kawasan Konservasi dan Perlindungan Flora-Fauna Indonesia</h1>
+    <p class="lead">Setelah memahami strategi in-situ dan ex-situ, sekarang kita membahas ruang perlindungannya: kawasan konservasi. Kawasan ini tidak boleh diperlakukan seperti ruang biasa karena di dalamnya ada habitat, spesies, aturan, dan batas aktivitas manusia.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#masalah">Mulai dari Masalah</a>
+      <a class="btn accent" href="#jenis">Kenali Jenis Kawasan</a>
+      <a class="btn" href="#kuis">Kerjakan Kuis</a>
+      <button class="btn" onclick="window.print()">Cetak Ringkasan</button>
+    </div>
+  </div>
+  <aside class="hero-panel">
+    <figure class="hero-photo">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Rinca_Island.jpg?width=1920" alt="Bentang alam Rinca sebagai contoh kawasan konservasi" fetchpriority="high" onerror="imageFallback(this)">
+      <figcaption class="hero-photo-label">Kawasan konservasi menjaga habitat, bukan sekadar menyimpan daftar satwa langka.</figcaption>
+    </figure>
+    <div class="question-box">
+      <strong>Masalah utama</strong>
+      Bagaimana kawasan konservasi dapat melindungi flora dan fauna dari ancaman manusia dan perubahan lingkungan?
+    </div>
+  </aside>
+</section>
+
+<section id="masalah">
+  <div class="section-title">
+    <h2>Mulai dari Masalah Nyata</h2>
+    <p>Perhatikan situasi berikut. Kawasan konservasi dibuat karena flora-fauna tidak cukup hanya “diketahui”, tetapi perlu ruang hidup yang aman.</p>
+  </div>
+  <div class="grid grid-4">
+    <article class="card visual-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_(Varanus_komodoensis).jpg?width=1920" alt="Komodo sebagai satwa liar" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="body">
+        <span class="tag">Satwa liar</span>
+        <h3>Satwa terganggu wisata</h3>
+        <p>Jika wisata tidak diatur, satwa dapat stres, berubah perilaku, atau mendekati manusia.</p>
+      </div>
+    </article>
+    <article class="card visual-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tropical_rain_forest.jpg?width=1920" alt="Hutan hujan tropis" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="body">
+        <span class="tag">Habitat</span>
+        <h3>Habitat rusak</h3>
+        <p>Perburuan, kebakaran, deforestasi, dan pengambilan tumbuhan dapat mengurangi kualitas habitat.</p>
+      </div>
+    </article>
+    <article class="card visual-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Benoa_Bali_Indonesia-Mangrove-forest-02.jpg?width=1920" alt="Hutan mangrove" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="body">
+        <span class="tag">Pesisir</span>
+        <h3>Ekosistem pesisir tertekan</h3>
+        <p>Sampah, alih fungsi lahan, dan aktivitas manusia dapat mengganggu habitat pesisir.</p>
+      </div>
+    </article>
+    <article class="card visual-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cenderawasih_Bird_-_Papua.jpg?width=900" alt="Cenderawasih" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="body">
+        <span class="tag">Perburuan</span>
+        <h3>Spesies kunci diburu</h3>
+        <p>Perdagangan ilegal dan perburuan mengancam populasi, terutama spesies yang persebarannya terbatas.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="pengertian">
+  <div class="section-title">
+    <h2>Pengertian Kunci</h2>
+    <p>Pahami istilah berikut agar tidak semua kawasan perlindungan dianggap sama.</p>
+  </div>
+  <div class="grid grid-3">
+    <div class="term-card"><h3>Kawasan konservasi</h3><p>Ruang yang ditetapkan untuk melindungi ekosistem, habitat, flora, fauna, proses alam, dan keanekaragaman hayati.</p></div>
+    <div class="term-card"><h3>Habitat</h3><p>Tempat hidup flora-fauna yang menyediakan makanan, air, tempat berlindung, ruang gerak, dan tempat berkembang biak.</p></div>
+    <div class="term-card"><h3>Zona inti</h3><p>Bagian kawasan yang perlindungannya sangat ketat karena menjadi ruang penting bagi ekosistem dan spesies.</p></div>
+    <div class="term-card"><h3>Zona pemanfaatan</h3><p>Bagian kawasan yang dapat dimanfaatkan terbatas, misalnya untuk wisata alam, edukasi, atau penelitian dengan aturan.</p></div>
+    <div class="term-card"><h3>Daya dukung</h3><p>Kemampuan kawasan menampung aktivitas manusia tanpa merusak habitat, satwa, tumbuhan, dan kenyamanan ekologis.</p></div>
+    <div class="term-card"><h3>Aturan perilaku</h3><p>Batasan tindakan pengunjung atau masyarakat agar kawasan tetap aman bagi flora-fauna, bukan hanya aman bagi manusia.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="story-panel">
+    <div class="section-title" style="margin-bottom:10px;">
+      <h2>Mengapa Kawasan Konservasi Perlu Aturan?</h2>
+      <p>Aturan bukan sekadar larangan. Aturan dibuat agar manusia dapat belajar dari alam tanpa merusak ruang hidup flora-fauna.</p>
+    </div>
+    <div class="story-grid">
+      <div class="story-item"><h3>1. Melindungi habitat</h3><p>Habitat harus tetap menyediakan makanan, air, perlindungan, dan ruang berkembang biak.</p></div>
+      <div class="story-item"><h3>2. Mengurangi gangguan</h3><p>Kebisingan, sampah, dan jarak terlalu dekat dapat mengubah perilaku satwa.</p></div>
+      <div class="story-item"><h3>3. Mencegah eksploitasi</h3><p>Perburuan, perdagangan ilegal, dan pengambilan tumbuhan perlu dicegah.</p></div>
+      <div class="story-item"><h3>4. Menjaga fungsi belajar</h3><p>Wisata dan pendidikan boleh dilakukan jika tidak merusak kawasan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="jenis">
+  <div class="section-title">
+    <h2>Jenis Kawasan Konservasi</h2>
+    <p>Setiap kawasan memiliki fungsi berbeda. Jangan menyamakan semua kawasan sebagai “tempat wisata alam”.</p>
+  </div>
+  <div class="grid grid-2">
+    <article class="type-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Rinca_Island.jpg?width=1920" alt="Bentang alam Rinca" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="type-body">
+        <span class="tag">Perlindungan ekosistem</span>
+        <h3>Taman Nasional</h3>
+        <p>Melindungi ekosistem asli dan dapat dimanfaatkan terbatas untuk penelitian, pendidikan, dan wisata alam.</p>
+        <ul>
+          <li>ada aturan zonasi;</li>
+          <li>wisata harus mengikuti jalur dan batas aman;</li>
+          <li>habitat dan satwa tetap menjadi prioritas.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="type-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tropical_rain_forest.jpg?width=1920" alt="Hutan hujan tropis" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="type-body">
+        <span class="tag">Perlindungan ketat</span>
+        <h3>Cagar Alam</h3>
+        <p>Kawasan dengan perlindungan sangat ketat untuk menjaga proses alam, keunikan ekosistem, dan spesies yang ada di dalamnya.</p>
+        <ul>
+          <li>aktivitas manusia sangat dibatasi;</li>
+          <li>tidak diperlakukan sebagai tempat rekreasi umum;</li>
+          <li>tujuannya menjaga keaslian alam.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="type-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_(Varanus_komodoensis).jpg?width=1920" alt="Komodo sebagai satwa liar" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="type-body">
+        <span class="tag">Perlindungan satwa</span>
+        <h3>Suaka Margasatwa</h3>
+        <p>Kawasan yang berfokus pada perlindungan satwa liar dan habitatnya agar populasi tetap bertahan.</p>
+        <ul>
+          <li>melindungi satwa dan ruang hidupnya;</li>
+          <li>mencegah perburuan dan gangguan manusia;</li>
+          <li>penting untuk spesies yang populasinya tertekan.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="type-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Benoa_Bali_Indonesia-Mangrove-forest-02.jpg?width=1920" alt="Hutan mangrove" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="type-body">
+        <span class="tag">Pemanfaatan terbatas</span>
+        <h3>Taman Wisata Alam / Tahura</h3>
+        <p>Kawasan yang dapat dimanfaatkan untuk pendidikan, wisata alam, penelitian, dan konservasi dengan aturan yang jelas.</p>
+        <ul>
+          <li>wisata harus tetap ramah lingkungan;</li>
+          <li>pengunjung tidak boleh merusak atau mengambil unsur alam;</li>
+          <li>fungsi edukasi tetap harus kuat.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="ancaman">
+  <div class="section-title">
+    <h2>Ancaman terhadap Kawasan Konservasi</h2>
+    <p>Kawasan konservasi tetap dapat rusak jika ancaman tidak dikendalikan.</p>
+  </div>
+  <div class="check-grid">
+    <div class="check-card"><h3>Perburuan dan perdagangan ilegal</h3><p>Mengurangi populasi satwa dan dapat memutus proses regenerasi. Spesies dengan persebaran sempit paling rentan.</p></div>
+    <div class="check-card"><h3>Wisata tidak bertanggung jawab</h3><p>Memberi makan satwa, keluar jalur, membuat kebisingan, atau terlalu dekat dapat mengganggu perilaku satwa.</p></div>
+    <div class="check-card"><h3>Sampah dan pencemaran</h3><p>Sampah dapat melukai satwa, mencemari air, dan menurunkan kualitas habitat.</p></div>
+    <div class="check-card"><h3>Kebakaran dan deforestasi</h3><p>Menghilangkan tempat berlindung, sumber makanan, dan jalur pergerakan flora-fauna.</p></div>
+  </div>
+</section>
+
+<section id="kasus">
+  <div class="section-title">
+    <h2>Studi Kasus Analisis Kawasan</h2>
+    <p>Baca setiap kasus dengan pola: kawasan, ancaman, aturan, dan alasan perlindungan.</p>
+  </div>
+  <div class="case-list">
+    <article class="case-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Rinca_Island.jpg?width=1920" alt="Bentang Rinca" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="case-body">
+        <h3>1. Taman Nasional dan wisata terbatas</h3>
+        <p>Wisata alam dapat mendukung edukasi, tetapi harus diatur. Pengunjung perlu mengikuti jalur resmi, menjaga jarak dari satwa, tidak memberi makan, dan tidak meninggalkan sampah.</p>
+        <div class="case-points">
+          <div><strong>Kawasan</strong> Taman nasional.</div>
+          <div><strong>Ancaman</strong> Wisata tidak tertib dan gangguan satwa.</div>
+          <div><strong>Aturan</strong> Jalur resmi, pemandu, jarak aman, larangan memberi makan.</div>
+          <div><strong>Alasan</strong> Satwa tetap liar dan habitat tidak terganggu.</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tropical_rain_forest.jpg?width=1920" alt="Hutan hujan tropis" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="case-body">
+        <h3>2. Cagar alam dan perlindungan ketat</h3>
+        <p>Cagar alam tidak cocok diperlakukan sebagai tempat rekreasi bebas. Aktivitas manusia dibatasi karena tujuan utamanya menjaga keutuhan proses alam.</p>
+        <div class="case-points">
+          <div><strong>Kawasan</strong> Cagar alam.</div>
+          <div><strong>Ancaman</strong> Pengambilan tumbuhan, pembukaan jalur liar, gangguan habitat.</div>
+          <div><strong>Aturan</strong> Akses sangat terbatas untuk kepentingan tertentu.</div>
+          <div><strong>Alasan</strong> Proses alam perlu tetap berlangsung tanpa gangguan besar.</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cenderawasih_Bird_-_Papua.jpg?width=900" alt="Cenderawasih Papua" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="case-body">
+        <h3>3. Suaka margasatwa dan perlindungan satwa</h3>
+        <p>Jika suatu satwa terancam perburuan atau habitatnya menyempit, perlindungan tidak cukup hanya melarang perburuan. Habitat dan jalur hidupnya juga harus dijaga.</p>
+        <div class="case-points">
+          <div><strong>Kawasan</strong> Suaka margasatwa.</div>
+          <div><strong>Ancaman</strong> Perburuan dan perdagangan ilegal.</div>
+          <div><strong>Aturan</strong> Pengawasan satwa, larangan berburu, perlindungan habitat.</div>
+          <div><strong>Alasan</strong> Satwa membutuhkan ruang aman untuk makan, bergerak, dan berkembang biak.</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case-card">
+      <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Benoa_Bali_Indonesia-Mangrove-forest-02.jpg?width=1920" alt="Hutan mangrove" loading="lazy" onerror="imageFallback(this)"></figure>
+      <div class="case-body">
+        <h3>4. Taman wisata alam dan etika pengunjung</h3>
+        <p>Jika kawasan dibuka untuk wisata alam, pengunjung tetap harus mematuhi aturan. Wisata yang baik tidak mengambil, merusak, memberi makan satwa, atau meninggalkan sampah.</p>
+        <div class="case-points">
+          <div><strong>Kawasan</strong> Taman wisata alam/Tahura.</div>
+          <div><strong>Ancaman</strong> Sampah, kerusakan jalur, gangguan vegetasi.</div>
+          <div><strong>Aturan</strong> Bawa kembali sampah, tetap di jalur, tidak mengambil tumbuhan.</div>
+          <div><strong>Alasan</strong> Kawasan tetap bisa menjadi ruang belajar tanpa kehilangan fungsi konservasi.</div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="aturan">
+  <div class="section-title">
+    <h2>Boleh, Tidak Boleh, atau Boleh dengan Syarat?</h2>
+    <p>Gunakan tabel ini untuk membedakan perilaku pengunjung yang aman dan berisiko.</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Aktivitas</th>
+          <th>Keputusan</th>
+          <th>Alasan</th>
+          <th>Risiko jika dilanggar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mengikuti jalur resmi dan arahan pemandu</td>
+          <td><strong>Boleh</strong></td>
+          <td>Mengurangi risiko mengganggu habitat dan menjaga keselamatan.</td>
+          <td>Jika keluar jalur, pengunjung bisa merusak habitat kecil yang tidak terlihat.</td>
+        </tr>
+        <tr>
+          <td>Memberi makan satwa liar</td>
+          <td><strong>Tidak boleh</strong></td>
+          <td>Mengubah perilaku satwa dan dapat membuat satwa bergantung pada manusia.</td>
+          <td>Konflik manusia-satwa dapat meningkat.</td>
+        </tr>
+        <tr>
+          <td>Memotret satwa dari jarak aman</td>
+          <td><strong>Boleh dengan syarat</strong></td>
+          <td>Tidak mendekat, tidak mengejar, tidak memakai cara yang mengganggu satwa.</td>
+          <td>Satwa bisa stres atau menyerang jika merasa terancam.</td>
+        </tr>
+        <tr>
+          <td>Mengambil tumbuhan, batu, sarang, atau bagian alam</td>
+          <td><strong>Tidak boleh</strong></td>
+          <td>Unsur alam punya fungsi ekologis dan tidak boleh diambil sembarangan.</td>
+          <td>Habitat rusak dan proses alam terganggu.</td>
+        </tr>
+        <tr>
+          <td>Melaporkan perburuan atau perdagangan ilegal</td>
+          <td><strong>Boleh</strong></td>
+          <td>Membantu pengawasan kawasan melalui jalur aman dan bertanggung jawab.</td>
+          <td>Jika dibiarkan, populasi spesies terancam makin menurun.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="latihan">
+  <div class="section-title">
+    <h2>Latihan Analisis Kawasan</h2>
+    <p>Jawab dengan pola: jenis kawasan, ancaman, aturan, dan alasan.</p>
+  </div>
+  <div class="practice-grid">
+    <div class="practice-card">
+      <h3>Kasus 1: Pengunjung memberi makan satwa</h3>
+      <p>Sebuah kawasan wisata alam ramai pengunjung. Beberapa orang memberi makanan agar satwa mendekat dan mudah difoto.</p>
+      <div class="answer-pattern">Tantangan: Jelaskan mengapa aktivitas ini tidak boleh dan apa aturan yang tepat.</div>
+    </div>
+    <div class="practice-card">
+      <h3>Kasus 2: Jalur liar di hutan</h3>
+      <p>Pengunjung membuat jalur sendiri agar perjalanan lebih cepat. Jalur itu melewati vegetasi rapat dan area yang jarang dilalui manusia.</p>
+      <div class="answer-pattern">Tantangan: Hubungkan jalur liar dengan kerusakan habitat dan perlunya zonasi.</div>
+    </div>
+    <div class="practice-card">
+      <h3>Kasus 3: Perburuan burung khas</h3>
+      <p>Burung khas wilayah tertentu diburu karena bulunya indah. Populasinya menurun dan habitatnya juga mulai terganggu.</p>
+      <div class="answer-pattern">Tantangan: Jelaskan mengapa perlindungan satwa harus dibarengi pengawasan habitat dan edukasi.</div>
+    </div>
+  </div>
+</section>
+
+<section id="aktivitas">
+  <div class="section-title">
+    <h2>Permainan Boleh atau Tidak Boleh?</h2>
+    <p>Pilih keputusan terbaik untuk setiap aktivitas di kawasan konservasi.</p>
+  </div>
+  <div class="activity">
+    <div class="activity-display">
+      <figure class="activity-photo">
+        <img id="gameImage" src="https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_(Varanus_komodoensis).jpg?width=1920" alt="Aktivitas kawasan konservasi" loading="lazy" onerror="imageFallback(this)">
+      </figure>
+      <h3 id="gameName">Memotret satwa dari jarak aman dan tidak keluar jalur</h3>
+      <p>Keputusan apa yang paling tepat?</p>
+      <div style="display:flex;justify-content:center;margin-top:12px"><span class="pill" id="gameCount">1 dari 6</span></div>
+    </div>
+    <div class="card card-pad">
+      <h3>Pilih jawaban:</h3>
+      <div id="gameOptions"></div>
+      <div class="feedback-box" id="gameFeedback"></div>
+      <div class="hero-actions" style="margin-top:16px">
+        <button class="btn primary" onclick="nextGame()">Soal Berikutnya</button>
+        <button class="btn" onclick="resetGame()">Ulangi</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="kuis">
+  <div class="section-title">
+    <h2>Kuis Analisis</h2>
+    <p>Baca kasus, lalu pilih keputusan yang paling tepat untuk menjaga kawasan konservasi.</p>
+  </div>
+
+  <div class="card card-pad" style="margin-bottom:18px;">
+    <h3>Skor: <span id="quizScore">0</span>/6</h3>
+    <p id="quizFeedback">Jawab pertanyaan, lalu baca pembahasan singkatnya.</p>
+    <div class="hero-actions" style="margin-top:14px">
+      <button class="btn primary" onclick="resetQuiz()">Ulangi Kuis</button>
+    </div>
+  </div>
+
+  <div>
+    <div class="card card-pad quiz-card" data-answer="c" data-explain="Taman nasional dapat dimanfaatkan untuk pendidikan, penelitian, dan wisata terbatas, tetapi kegiatan pengunjung harus diatur agar tidak mengganggu satwa dan habitat.">
+      <h3>1. Sebuah taman nasional ramai dikunjungi. Sebagian pengunjung keluar dari jalur untuk mendekati satwa. Keputusan yang paling tepat adalah...</h3>
+      <button class="option" data-option="a">Membebaskan pengunjung masuk ke semua area.</button>
+      <button class="option" data-option="b">Memberi makan satwa agar lebih mudah difoto.</button>
+      <button class="option" data-option="c">Memperjelas jalur resmi, memberi pemandu, menjaga jarak aman, dan melakukan edukasi pengunjung.</button>
+      <button class="option" data-option="d">Menghapus aturan kunjungan agar wisata lebih ramai.</button>
+      <div class="quiz-explain"></div>
+    </div>
+
+    <div class="card card-pad quiz-card" data-answer="a" data-explain="Cagar alam memiliki perlindungan ketat karena tujuan utamanya menjaga keutuhan ekosistem dan proses alam. Aktivitas bebas berisiko merusak kawasan.">
+      <h3>2. Kawasan dengan ekosistem unik dan spesies langka diusulkan menjadi tempat wisata bebas. Jika kawasan itu berfungsi sebagai cagar alam, keputusan yang paling tepat adalah...</h3>
+      <button class="option" data-option="a">Membatasi aktivitas secara ketat agar ekosistem dan proses alam tetap terlindungi.</button>
+      <button class="option" data-option="b">Membuka semua area agar pengunjung dapat mengambil sampel tumbuhan.</button>
+      <button class="option" data-option="c">Mengubahnya menjadi area komersial sepenuhnya.</button>
+      <button class="option" data-option="d">Membolehkan semua kegiatan selama pengunjung membayar tiket.</button>
+      <div class="quiz-explain"></div>
+    </div>
+
+    <div class="card card-pad quiz-card" data-answer="d" data-explain="Suaka margasatwa berfokus pada perlindungan satwa liar beserta habitatnya. Perburuan dan kerusakan habitat harus dikendalikan.">
+      <h3>3. Populasi burung khas di suatu kawasan menurun karena perburuan dan rusaknya habitat. Bentuk perlindungan yang paling sesuai adalah...</h3>
+      <button class="option" data-option="a">Membiarkan perburuan selama burung masih terlihat.</button>
+      <button class="option" data-option="b">Mengambil burung untuk dipelihara warga sekitar.</button>
+      <button class="option" data-option="c">Membuka seluruh kawasan untuk aktivitas bebas.</button>
+      <button class="option" data-option="d">Melindungi satwa dan habitatnya melalui pengawasan, larangan berburu, dan pemulihan ruang hidup.</button>
+      <div class="quiz-explain"></div>
+    </div>
+
+    <div class="card card-pad quiz-card" data-answer="b" data-explain="Memberi makan satwa liar dapat mengubah perilaku satwa, membuat satwa bergantung pada manusia, dan meningkatkan risiko konflik.">
+      <h3>4. Di kawasan konservasi, pengunjung memberi makanan kepada satwa agar mendekat. Dampak yang paling mungkin terjadi adalah...</h3>
+      <button class="option" data-option="a">Satwa menjadi lebih mandiri mencari makan di alam.</button>
+      <button class="option" data-option="b">Perilaku satwa berubah, ketergantungan meningkat, dan konflik manusia-satwa bisa terjadi.</button>
+      <button class="option" data-option="c">Habitat otomatis menjadi lebih sehat.</button>
+      <button class="option" data-option="d">Tidak ada dampak karena makanan manusia selalu sesuai untuk satwa.</button>
+      <div class="quiz-explain"></div>
+    </div>
+
+    <div class="card card-pad quiz-card" data-answer="c" data-explain="Jika sampah meningkat, vegetasi rusak, dan satwa menghindar, aktivitas pengunjung sudah menekan daya dukung kawasan. Perlu pembatasan dan pengawasan.">
+      <h3>5. Setelah jumlah pengunjung meningkat, sampah makin banyak, beberapa tanaman rusak, dan satwa makin jarang terlihat di dekat jalur. Kesimpulan yang paling tepat adalah...</h3>
+      <button class="option" data-option="a">Kawasan pasti berhasil karena pengunjung bertambah.</button>
+      <button class="option" data-option="b">Aturan pengunjung tidak diperlukan.</button>
+      <button class="option" data-option="c">Daya dukung kawasan mulai tertekan sehingga perlu pembatasan, pengawasan, dan edukasi.</button>
+      <button class="option" data-option="d">Kerusakan tidak berhubungan dengan aktivitas manusia.</button>
+      <div class="quiz-explain"></div>
+    </div>
+
+    <div class="card card-pad quiz-card" data-answer="a" data-explain="Kunjungan edukasi harus mengikuti etika konservasi: tetap di jalur resmi, tidak mengambil bagian alam, tidak memberi makan satwa, dan membawa kembali sampah.">
+      <h3>6. Saat kunjungan edukasi ke kawasan konservasi, kegiatan yang paling sesuai adalah...</h3>
+      <button class="option" data-option="a">Mengamati dari jalur resmi, mencatat temuan, mengambil foto dari jarak aman, dan membawa kembali sampah.</button>
+      <button class="option" data-option="b">Mengambil daun, batu, atau sarang sebagai suvenir.</button>
+      <button class="option" data-option="c">Membuat jalur sendiri agar lebih banyak objek terlihat.</button>
+      <button class="option" data-option="d">Memberi makan satwa agar pengamatan lebih mudah.</button>
+      <div class="quiz-explain"></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="refleksi">
+  <div class="section-title">
+    <h2>Refleksi Individu</h2>
+    <p>Gunakan bagian ini untuk mengecek pemahaman sebelum menutup pertemuan.</p>
+  </div>
+  <div class="reflection-grid">
+    <div class="reflection-card">
+      <h3>Aturan paling penting</h3>
+      <p>Aturan kawasan konservasi apa yang menurutmu paling penting? Jelaskan alasannya.</p>
+    </div>
+    <div class="reflection-card">
+      <h3>Ancaman paling dekat</h3>
+      <p>Ancaman apa yang paling sering terlihat di tempat wisata alam atau lingkungan sekitar?</p>
+    </div>
+    <div class="reflection-card">
+      <h3>Peran pengunjung</h3>
+      <p>Apa tindakan sederhana yang bisa dilakukan pengunjung agar tidak merusak kawasan?</p>
+    </div>
+  </div>
+</section>
+
+<section id="penutup">
+  <div class="final-summary">
+    <div class="section-title" style="margin-bottom:12px">
+      <h2>Kesimpulan Inti</h2>
+      <p>Kesimpulan diletakkan di akhir setelah pengamatan, pengertian, jenis kawasan, kasus, latihan, kuis, dan refleksi.</p>
+    </div>
+    <div class="grid grid-2">
+      <div>
+        <h3>Kawasan konservasi melindungi ruang hidup</h3>
+        <p>Flora dan fauna membutuhkan habitat yang aman. Kawasan konservasi membantu menjaga ruang hidup, proses alam, dan populasi spesies melalui aturan dan pengawasan.</p>
+      </div>
+      <div>
+        <h3>Aturan dibuat untuk menjaga keseimbangan</h3>
+        <p>Wisata, pendidikan, dan penelitian dapat dilakukan secara terbatas jika tidak mengganggu satwa, merusak tumbuhan, meninggalkan sampah, atau melewati batas daya dukung kawasan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Bahan ajar interaktif Geografi SMA • Pertemuan 8 • Kawasan Konservasi dan Perlindungan Flora-Fauna Indonesia</p>
+</footer>
+</main>
+
+<script>
+const progress=document.getElementById('progress');
+window.addEventListener('scroll',()=>{
+  const top=window.scrollY;
+  const h=document.body.scrollHeight-window.innerHeight;
+  progress.style.width=(h>0?top/h*100:0)+'%';
+});
+function imageFallback(img){
+  const parent=img.closest('figure') || img.parentElement;
+  if(parent) parent.classList.add('image-error');
+  img.remove();
+}
+const gameItems=[
+  {image:'https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_(Varanus_komodoensis).jpg?width=1920', name:'Memotret satwa dari jarak aman dan tidak keluar jalur', answer:'Boleh dengan syarat', options:['Boleh','Tidak boleh','Boleh dengan syarat'], feedback:'Benar. Boleh jika tidak mendekat, tidak mengejar, dan tetap mengikuti aturan kawasan.'},
+  {image:'https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_(Varanus_komodoensis).jpg?width=1920', name:'Memberi makan satwa liar agar mendekat', answer:'Tidak boleh', options:['Boleh','Tidak boleh','Boleh dengan syarat'], feedback:'Benar. Memberi makan satwa dapat mengubah perilaku dan meningkatkan konflik.'},
+  {image:'https://commons.wikimedia.org/wiki/Special:FilePath/Tropical_rain_forest.jpg?width=1920', name:'Mengambil tumbuhan dari kawasan konservasi', answer:'Tidak boleh', options:['Boleh','Tidak boleh','Boleh dengan syarat'], feedback:'Benar. Mengambil tumbuhan dapat merusak habitat dan proses alam.'},
+  {image:'https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Rinca_Island.jpg?width=1920', name:'Mengikuti jalur resmi bersama pemandu', answer:'Boleh', options:['Boleh','Tidak boleh','Boleh dengan syarat'], feedback:'Benar. Mengikuti jalur resmi membantu menjaga habitat dan keselamatan.'},
+  {image:'https://commons.wikimedia.org/wiki/Special:FilePath/Benoa_Bali_Indonesia-Mangrove-forest-02.jpg?width=1920', name:'Membuang sampah karena kawasan terlihat luas', answer:'Tidak boleh', options:['Boleh','Tidak boleh','Boleh dengan syarat'], feedback:'Benar. Sampah dapat mencemari habitat dan melukai satwa.'},
+  {image:'https://commons.wikimedia.org/wiki/Special:FilePath/Cenderawasih_Bird_-_Papua.jpg?width=900', name:'Melaporkan dugaan perburuan atau perdagangan ilegal melalui jalur aman', answer:'Boleh', options:['Boleh','Tidak boleh','Boleh dengan syarat'], feedback:'Benar. Pelaporan aman membantu perlindungan satwa.'}
+];
+let currentGame=0,gameAnswered=false;
+function renderGame(){
+  const item=gameItems[currentGame];
+  const img=document.getElementById('gameImage');
+  img.src=item.image; img.alt=item.name;
+  document.getElementById('gameName').textContent=item.name;
+  document.getElementById('gameCount').textContent=`${currentGame+1} dari ${gameItems.length}`;
+  const options=document.getElementById('gameOptions');
+  const feedback=document.getElementById('gameFeedback');
+  feedback.classList.remove('show'); feedback.textContent=''; options.innerHTML='';
+  item.options.forEach(opt=>{
+    const btn=document.createElement('button');
+    btn.className='option'; btn.textContent=opt; btn.onclick=()=>answerGame(btn,opt);
+    options.appendChild(btn);
+  });
+  gameAnswered=false;
+}
+function answerGame(button,choice){
+  if(gameAnswered)return; gameAnswered=true;
+  const item=gameItems[currentGame];
+  document.querySelectorAll('#gameOptions .option').forEach(btn=>{
+    btn.disabled=true;
+    if(btn.textContent===item.answer) btn.classList.add('correct');
+  });
+  if(choice!==item.answer){
+    button.classList.add('wrong');
+    document.getElementById('gameFeedback').textContent=`Belum tepat. Jawaban yang lebih sesuai: ${item.answer}. ${item.feedback}`;
+  }else{
+    document.getElementById('gameFeedback').textContent=item.feedback;
+  }
+  document.getElementById('gameFeedback').classList.add('show');
+}
+function nextGame(){currentGame=(currentGame+1)%gameItems.length;renderGame()}
+function resetGame(){currentGame=0;renderGame()}
+const quizAnswered=new Map();
+document.querySelectorAll('.quiz-card').forEach((card,index)=>{
+  card.querySelectorAll('.option').forEach(option=>{
+    option.addEventListener('click',()=>{
+      if(quizAnswered.has(index))return;
+      const correct=card.dataset.answer;
+      const chosen=option.dataset.option;
+      card.querySelectorAll('.option').forEach(btn=>{
+        btn.disabled=true;
+        if(btn.dataset.option===correct)btn.classList.add('correct');
+      });
+      if(chosen!==correct)option.classList.add('wrong');
+      const explain=card.querySelector('.quiz-explain');
+      if(explain){
+        explain.innerHTML='<strong>Pembahasan:</strong> '+card.dataset.explain;
+        explain.classList.add('show');
+      }
+      quizAnswered.set(index,chosen===correct);
+      updateQuizScore();
+    });
+  });
+});
+function updateQuizScore(){
+  const total=document.querySelectorAll('.quiz-card').length;
+  const score=Array.from(quizAnswered.values()).filter(Boolean).length;
+  document.getElementById('quizScore').textContent=score;
+  const feedback=document.getElementById('quizFeedback');
+  if(quizAnswered.size<total) feedback.textContent='Lanjutkan sampai semua pertanyaan terjawab.';
+  else if(score===total) feedback.textContent='Mantap. Kamu sudah memahami materi melalui kasus yang diberikan.';
+  else if(score>=Math.ceil(total*0.7)) feedback.textContent='Bagus. Coba teliti lagi hubungan antara kasus dan konsep materinya.';
+  else feedback.textContent='Ayo ulangi. Baca lagi kasusnya dan perhatikan alasan setiap jawaban.';
+}
+function resetQuiz(){
+  quizAnswered.clear();
+  document.getElementById('quizScore').textContent='0';
+  document.getElementById('quizFeedback').textContent='Jawab pertanyaan, lalu baca pembahasan singkatnya.';
+  document.querySelectorAll('.quiz-card').forEach(card=>{
+    card.querySelectorAll('.option').forEach(btn=>{
+      btn.disabled=false; btn.classList.remove('correct','wrong');
+    });
+    const explain=card.querySelector('.quiz-explain');
+    if(explain){explain.classList.remove('show'); explain.textContent='';}
+  });
+}
+renderGame();
+</script>
+</body>
+</html>
